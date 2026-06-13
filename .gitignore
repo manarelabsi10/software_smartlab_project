@@ -3,8 +3,6 @@ node_modules/
 npm-debug.log
 
 # Environment
-.env
-.env.local
 
 # Database
 *.db
@@ -21,7 +19,6 @@ uploads/*
 logs/
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -47,3 +44,4 @@ docs/superpowers/presentation/
 .opencode/
 coverage/
 test.db-journal
+config.bat
